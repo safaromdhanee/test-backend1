@@ -1,0 +1,10 @@
+# CPU training (default PyPI wheels)
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.2.0
+matplotlib>=3.3.0
+scipy>=1.4.1
+requests>=2.23.0
+psutil>=5.8.0
+ultralytics-thop>=2.0.18
+albumentations>=1.4.0

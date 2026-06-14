@@ -1,0 +1,17 @@
+# NVIDIA GPU training — install AFTER uninstalling CPU-only torch if needed:
+#   python -m pip uninstall torch torchvision -y
+#   python -m pip install -r ai_training/requirements-train-gpu.txt
+#
+# Pick the CUDA wheel index that matches your driver:
+#   cu124 = CUDA 12.4, cu121 = CUDA 12.1 (see https://pytorch.org)
+
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.2.0
+matplotlib>=3.3.0
+scipy>=1.4.1
+requests>=2.23.0
+psutil>=5.8.0
+ultralytics-thop>=2.0.18
+albumentations>=1.4.0

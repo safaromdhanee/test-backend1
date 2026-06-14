@@ -1,0 +1,48 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "AI: Train YOLO",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ai_training.train",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": false
+    },
+    {
+      "name": "AI: Export model (ONNX)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ai_training.export",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "AI: Evaluate model",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ai_training.evaluate",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "AI: Check dataset",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "ai_training.collect_check",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Backend: FastAPI (uvicorn)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["app.main:app", "--reload", "--host", "0.0.0.0", "--port", "8000"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": false
+    }
+  ]
+}

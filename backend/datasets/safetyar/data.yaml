@@ -1,0 +1,19 @@
+path: datasets/safetyar
+train: images/train
+val:   images/val
+test:  images/test
+
+nc: 12
+names:
+  - door_open
+  - door_closed
+  - window_open
+  - window_closed
+  - flask_open
+  - flask_closed
+  - bottle_open
+  - bottle_closed
+  - danger_label
+  - exit_sign
+  - chair
+  - box

@@ -1,0 +1,82 @@
+path: datasets/merged_dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 58
+names:
+  # Chemical Lab Equipment (27)
+  - "0"
+  - "1"
+  - "2"
+  - "3"
+  - "4"
+  - "5"
+  - "6"
+  - Beaker
+  - Buchner_Funnel
+  - Conical_Flask
+  - Funnel
+  - Glass_Rod
+  - Measuring_Cylinder
+  - Mechanical_Balance_Scale
+  - Pear shaped flask
+  - Pipette
+  - Porcelain_Mortar Pestle
+  - Reagent_Bottle
+  - Round_Bottom_Flask
+  - Separating_Funnel
+  - Spirit_Lamp
+  - TestTube_Holder
+  - Test_Tube
+  - Volumetric_Flask
+  - Wash_Bottle
+  - Weighing_Bottle
+  - undefined
+
+  # Chemical Spills (2)
+  - chemical
+  - Spill
+
+  # Exhibition Hall (18)
+  - backpack
+  - banner
+  - box
+  - chair
+  - desk
+  - door
+  - fire extinguisher
+  - light bulb
+  - miscellaneous
+  - motorcycle
+  - person
+  - pillar
+  - staircase
+  - table
+  - tiled floor
+  - trash bin
+  - tree
+  - window
+
+  # Warning Signs (5)
+  - safety
+  - traffic
+  - warning
+  - T_rotated_90_deg
+  - cross
+
+  # Lab Signs (3)
+  - die
+  - fire
+  - hurt
+
+  # Door Detection (3)
+  - closed
+  - open
+  - semi
+
+roboflow:
+  workspace: merged
+  project: merged_master_dataset
+  version: 1
+  license: CC BY 4.0
